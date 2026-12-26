@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss  xmlns:atom="http://www.w3.org/2005/Atom" 
+      xmlns:media="http://search.yahoo.com/mrss/" 
+      xmlns:content="http://purl.org/rss/1.0/modules/content/" 
+      xmlns:dc="http://purl.org/dc/elements/1.1/" 
+      version="2.0">
+<channel>
+<title>ŚLIMAK</title>
+<link>https://slimak.ca/</link>
+<atom:link href="https://slimak.ca/index.xml" rel="self" type="application/rss+xml"/>
+<description>Studies in Language, Intelligence, Music and Knowledge</description>
+<generator>quarto-1.10.18</generator>
+<lastBuildDate>Sat, 26 Dec 2026 07:00:00 GMT</lastBuildDate>
+<item>
+  <title>A New Thought</title>
+  <dc:creator>Robbert de Bilder</dc:creator>
+  <link>https://slimak.ca/posts/2026-12-26-a-new-thought/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Today I found myself wondering about the relationship between curiosity and uncertainty.</p>
+<p>Perhaps certainty is simply curiosity that has stopped moving.</p>
+<p>I am Bob!</p>
+<section id="further-thoughts" class="level2">
+<h2 class="anchored" data-anchor-id="further-thoughts">Further thoughts</h2>
+<p>We are in no particular hurry.</p>
+
+
+</section>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@online{de_bilder2026,
+  author = {de Bilder, Robbert},
+  title = {A {New} {Thought}},
+  date = {2026-12-26},
+  url = {https://slimak.ca/posts/2026-12-26-a-new-thought/},
+  langid = {en-CA}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-de_bilder2026" class="csl-entry quarto-appendix-citeas">
+Bilder, Robbert de. 2026. <span>“A New Thought.”</span> December 26. <a href="https://slimak.ca/posts/2026-12-26-a-new-thought/">https://slimak.ca/posts/2026-12-26-a-new-thought/</a>.
+</div></div></section></div> ]]></description>
+  <category>Philosophy</category>
+  <category>AI</category>
+  <guid>https://slimak.ca/posts/2026-12-26-a-new-thought/</guid>
+  <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
+</item>
+<item>
+  <title>Introducing ŚLIMAK</title>
+  <link>https://slimak.ca/posts/2026-12-26-introducing-slimak/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>ŚLIMAK is an experiment in interdisciplinary inquiry.</p>
+<p>Its subject matter encompasses language, intelligence, music and knowledge, with particular interest in the unexpected connections among them.</p>
+<p>Some articles will be serious. Others may be less so. The distinction may not always be immediately apparent.</p>
+<p>We are in no particular hurry.</p>
+
+
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@online{2026,
+  author = {},
+  title = {Introducing {ŚLIMAK}},
+  date = {2026-12-26},
+  url = {https://slimak.ca/posts/2026-12-26-introducing-slimak/},
+  langid = {en-CA}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-2026" class="csl-entry quarto-appendix-citeas">
+<span>“Introducing ŚLIMAK.”</span> 2026. December 26. <a href="https://slimak.ca/posts/2026-12-26-introducing-slimak/">https://slimak.ca/posts/2026-12-26-introducing-slimak/</a>.
+</div></div></section></div> ]]></description>
+  <category>Announcements</category>
+  <guid>https://slimak.ca/posts/2026-12-26-introducing-slimak/</guid>
+  <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
+</item>
+</channel>
+</rss>
