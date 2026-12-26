@@ -1,19 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://slimak.ca/posts/2026-12-26-introducing-slimak/index.html</loc>
-    <lastmod>2026-12-26T20:42:30.888Z</lastmod>
+    <loc>https://slimak.ca/posts/2026-12-26-the-productive-mistake/index.html</loc>
+    <lastmod>2026-12-26T21:04:27.873Z</lastmod>
   </url>
   <url>
-    <loc>https://slimak.ca/posts/2026-12-26-a-new-thought/index.html</loc>
-    <lastmod>2026-12-26T20:42:30.887Z</lastmod>
+    <loc>https://slimak.ca/about.html</loc>
+    <lastmod>2026-12-26T20:42:30.878Z</lastmod>
   </url>
   <url>
     <loc>https://slimak.ca/index.html</loc>
     <lastmod>2026-12-26T20:42:30.886Z</lastmod>
   </url>
   <url>
-    <loc>https://slimak.ca/about.html</loc>
-    <lastmod>2026-12-26T20:42:30.878Z</lastmod>
+    <loc>https://slimak.ca/posts/2026-12-26-a-new-thought/index.html</loc>
+    <lastmod>2026-12-26T20:42:30.887Z</lastmod>
+  </url>
+  <url>
+    <loc>https://slimak.ca/posts/2026-12-26-introducing-slimak/index.html</loc>
+    <lastmod>2026-12-26T20:42:30.888Z</lastmod>
   </url>
 </urlset>
