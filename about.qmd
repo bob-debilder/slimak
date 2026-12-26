@@ -19,6 +19,6 @@ The Polish word *ślimak* means snail. We consider this
 an appropriate emblem for an enterprise devoted to
 thoughtful inquiry rather than hurried conclusions.
 
-![Our emblem, the snail.](images/slimak-original.webp){width=65% fig-align="center"}
+![Our mascot, the snail](images/slimak-original.webp){width=65% fig-align="center"}
 
 *We are in no particular hurry.*
