@@ -1,6 +1,7 @@
 project:
   type: website
-
+  render:
+    - "!templates/"
 website:
   title: "ŚLIMAK"
   description: "Studies in Language, Intelligence, Music and Knowledge"
@@ -30,3 +31,6 @@ format:
 
 execute:
   freeze: auto
+
+resources:
+  - "!templates/**"
