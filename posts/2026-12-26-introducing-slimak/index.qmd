@@ -1,0 +1,18 @@
+---
+title: "Introducing ŚLIMAK"
+description: "An enterprise in thoughtful inquiry."
+date: 2026-12-26
+categories:
+  - Announcements
+---
+
+ŚLIMAK is an experiment in interdisciplinary inquiry.
+
+Its subject matter encompasses language, intelligence,
+music and knowledge, with particular interest in the
+unexpected connections among them.
+
+Some articles will be serious. Others may be less so.
+The distinction may not always be immediately apparent.
+
+We are in no particular hurry.

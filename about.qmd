@@ -1,19 +1,20 @@
 ---
-title: "About"
-image: profile.jpg
-about:
-  template: jolla
-  links:
-    - icon: bluesky
-      text: Bluesky
-      href: https://bsky.app/
-    - icon: linkedin
-      text: LinkedIn
-      href: https://linkedin.com
-    - icon: github
-      text: Github
-      href: https://github.com
-
+title: "About ŚLIMAK"
 ---
 
-About this blog
+ŚLIMAK stands for **Studies in Language, Intelligence,
+Music and Knowledge**.
+
+It is an independent interdisciplinary undertaking
+exploring the relationships among language, intelligence,
+music, creativity and knowledge.
+
+Its interests include human and artificial intelligence,
+cognition, philosophy, memetics, humour and the nature
+of scientific inquiry.
+
+ŚLIMAK is a member of [The Menagerie](https://themenagerie.ca).
+
+The Polish word *ślimak* means snail. We consider this
+an appropriate emblem for an enterprise devoted to
+thoughtful inquiry rather than hurried conclusions.

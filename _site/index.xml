@@ -5,54 +5,32 @@
       xmlns:dc="http://purl.org/dc/elements/1.1/" 
       version="2.0">
 <channel>
-<title>test 1</title>
-<link>https://your-website-url.example.com/</link>
-<atom:link href="https://your-website-url.example.com/index.xml" rel="self" type="application/rss+xml"/>
-<description>A blog built with Quarto</description>
+<title>ŚLIMAK</title>
+<link>https://slimak.ca/</link>
+<atom:link href="https://slimak.ca/index.xml" rel="self" type="application/rss+xml"/>
+<description>Studies in Language, Intelligence, Music and Knowledge</description>
 <generator>quarto-1.10.18</generator>
 <lastBuildDate>Sat, 26 Dec 2026 07:00:00 GMT</lastBuildDate>
 <item>
-  <title>Post With Code</title>
-  <dc:creator>Harlow Malloc</dc:creator>
-  <link>https://your-website-url.example.com/posts/post-with-code/</link>
+  <title>Introducing ŚLIMAK</title>
+  <link>https://slimak.ca/posts/2026-12-26-introducing-slimak/</link>
   <description><![CDATA[ 
 
 
 
 
 
-<p>This is a post with executable code.</p>
+<p>ŚLIMAK is an experiment in interdisciplinary inquiry.</p>
+<p>Its subject matter encompasses language, intelligence, music and knowledge, with particular interest in the unexpected connections among them.</p>
+<p>Some articles will be serious. Others may be less so. The distinction may not always be immediately apparent.</p>
+<p>We are in no particular hurry.</p>
 
 
 
  ]]></description>
-  <category>news</category>
-  <category>code</category>
-  <category>analysis</category>
-  <guid>https://your-website-url.example.com/posts/post-with-code/</guid>
+  <category>Announcements</category>
+  <guid>https://slimak.ca/posts/2026-12-26-introducing-slimak/</guid>
   <pubDate>Sat, 26 Dec 2026 07:00:00 GMT</pubDate>
-  <media:content url="https://your-website-url.example.com/posts/post-with-code/image.jpg" medium="image" type="image/jpeg"/>
-</item>
-<item>
-  <title>Welcome To My Blog</title>
-  <dc:creator>Tristan O&#39;Malley</dc:creator>
-  <link>https://your-website-url.example.com/posts/welcome/</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<p>This is the first post in a Quarto blog. Welcome!</p>
-<p><img src="https://your-website-url.example.com/posts/welcome/thumbnail.jpg" class="img-fluid"></p>
-<p>Since this post doesn’t specify an explicit <code>image</code>, the first image in the post will be used in the listing page of posts.</p>
-
-
-
- ]]></description>
-  <category>news</category>
-  <guid>https://your-website-url.example.com/posts/welcome/</guid>
-  <pubDate>Wed, 23 Dec 2026 07:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

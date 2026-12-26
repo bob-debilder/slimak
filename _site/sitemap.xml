@@ -1,19 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://your-website-url.example.com/about.html</loc>
-    <lastmod>2026-12-26T20:07:05.069Z</lastmod>
+    <loc>https://slimak.ca/about.html</loc>
+    <lastmod>2026-12-26T20:10:41.470Z</lastmod>
   </url>
   <url>
-    <loc>https://your-website-url.example.com/posts/welcome/index.html</loc>
-    <lastmod>2026-12-26T20:07:05.067Z</lastmod>
+    <loc>https://slimak.ca/posts/2026-12-26-introducing-slimak/index.html</loc>
+    <lastmod>2026-12-26T20:11:16.871Z</lastmod>
   </url>
   <url>
-    <loc>https://your-website-url.example.com/posts/post-with-code/index.html</loc>
-    <lastmod>2026-12-26T20:07:05.068Z</lastmod>
-  </url>
-  <url>
-    <loc>https://your-website-url.example.com/index.html</loc>
-    <lastmod>2026-12-26T20:07:05.067Z</lastmod>
+    <loc>https://slimak.ca/index.html</loc>
+    <lastmod>2026-12-26T20:10:21.494Z</lastmod>
   </url>
 </urlset>
