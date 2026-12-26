@@ -1,7 +1,9 @@
 project:
   type: website
   render:
-    - "!templates/"
+    - index.qmd
+    - about.qmd
+    - "posts/**/*.qmd"
 website:
   title: "ŚLIMAK"
   description: "Studies in Language, Intelligence, Music and Knowledge"
