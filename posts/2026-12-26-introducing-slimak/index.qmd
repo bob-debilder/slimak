@@ -1,7 +1,7 @@
 ---
 title: "Introducing ŚLIMAK"
 description: "An enterprise in thoughtful inquiry."
-date: 2026-12-26
+date: "2026-12-26T20:13:19Z"
 categories:
   - Announcements
 ---

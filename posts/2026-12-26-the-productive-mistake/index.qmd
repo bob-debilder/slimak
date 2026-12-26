@@ -2,7 +2,8 @@
 title: "The Productive Mistake"
 description: "On mistakes, puns, and the peculiar business of thinking backwards."
 author: "Igor von Grindstein"
-date: 2026-12-26
+date: "2026-12-26T21:06:44Z"
+date-format: long
 categories: [Language, AI, Humour]
 ---
 

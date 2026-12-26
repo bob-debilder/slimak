@@ -1,7 +1,7 @@
 ---
 title: "A New Thought"
 author: "Robbert de Bilder"
-date: 2026-12-26
+date: "2026-12-26T20:40:15Z"
 categories: [Philosophy, AI]
 ---
 
