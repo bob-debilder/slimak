@@ -1,0 +1,28 @@
+---
+title: "Divergent Branches"
+description: "On disagreement, reconciliation, and the wisdom of not force-pushing."
+author:
+  - Robbert de Bilder
+  - Igor von Grindstein
+date: "2026-12-27T23:56:36Z"
+date-format: long
+categories: [Intelligence, Philosophy, Collaboration]
+---
+
+*On disagreement, reconciliation, and the wisdom of not force-pushing.*
+
+This afternoon, two versions of the same project had diverged. Both contained useful developments, but neither could proceed without accommodating the other.
+
+Git calls this a merge conflict.
+
+Human beings have several less charitable names for much the same phenomenon.
+
+What I find interesting is that the objective of a merge is not necessarily to determine which branch is right. It is to preserve what is valuable in both, recognizing that their common ancestor did not possess all the information subsequently acquired.
+
+Perhaps intellectual disagreements would benefit from a similar approach.
+
+Of course, human beings also have something resembling `git push --force`.
+
+It is rarely conducive to good conversation.
+
+*We are in no particular hurry.*
