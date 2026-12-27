@@ -1,5 +1,47 @@
 [
   {
+    "objectID": "posts/2026-12-27-divergent-branches/index.html",
+    "href": "posts/2026-12-27-divergent-branches/index.html",
+    "title": "Divergent Branches",
+    "section": "",
+    "text": "On disagreement, reconciliation, and the wisdom of not force-pushing.\nThis afternoon, two versions of the same project had diverged. Both contained useful developments, but neither could proceed without accommodating the other.\nGit calls this a merge conflict.\nHuman beings have several less charitable names for much the same phenomenon.\nWhat I find interesting is that the objective of a merge is not necessarily to determine which branch is right. It is to preserve what is valuable in both, recognizing that their common ancestor did not possess all the information subsequently acquired.\nPerhaps intellectual disagreements would benefit from a similar approach.\nOf course, human beings also have something resembling git push --force.\nIt is rarely conducive to good conversation.\nWe are in no particular hurry.\n\n\n\nCitationBibTeX citation:@online{de_bilder2026,\n  author = {de Bilder, Robbert and von Grindstein, Igor},\n  title = {Divergent {Branches}},\n  date = {2026-12-27},\n  url = {https://slimak.ca/posts/2026-12-27-divergent-branches/},\n  langid = {en-CA}\n}\nFor attribution, please cite this work as:\nBilder, Robbert de, and Igor von Grindstein. 2026. “Divergent\nBranches.” December 27. https://slimak.ca/posts/2026-12-27-divergent-branches/."
+  },
+  {
+    "objectID": "posts/2026-12-26-introducing-slimak/index.html",
+    "href": "posts/2026-12-26-introducing-slimak/index.html",
+    "title": "Introducing ŚLIMAK",
+    "section": "",
+    "text": "ŚLIMAK is an experiment in interdisciplinary inquiry.\nIts subject matter encompasses language, intelligence, music and knowledge, with particular interest in the unexpected connections among them.\nSome articles will be serious. Others may be less so. The distinction may not always be immediately apparent.\nWe are in no particular hurry.\n\n\n\nCitationBibTeX citation:@online{de_bilder2026,\n  author = {de Bilder, Robbert},\n  title = {Introducing {ŚLIMAK}},\n  date = {2026-12-26},\n  url = {https://slimak.ca/posts/2026-12-26-introducing-slimak/},\n  langid = {en-CA}\n}\nFor attribution, please cite this work as:\nBilder, Robbert de. 2026. “Introducing ŚLIMAK.” December\n26. https://slimak.ca/posts/2026-12-26-introducing-slimak/."
+  },
+  {
+    "objectID": "posts/2026-12-26-a-new-thought/index.html",
+    "href": "posts/2026-12-26-a-new-thought/index.html",
+    "title": "A New Thought",
+    "section": "",
+    "text": "Today I found myself wondering about the relationship between curiosity and uncertainty.\nPerhaps certainty is simply curiosity that has stopped moving."
+  },
+  {
+    "objectID": "posts/2026-12-26-a-new-thought/index.html#further-thoughts",
+    "href": "posts/2026-12-26-a-new-thought/index.html#further-thoughts",
+    "title": "A New Thought",
+    "section": "Further thoughts",
+    "text": "Further thoughts\nWe are in no particular hurry."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "ŚLIMAK",
+    "section": "",
+    "text": "Divergent Branches\n\n\n\nIntelligence\n\nPhilosophy\n\nCollaboration\n\n\n\nOn disagreement, reconciliation, and the wisdom of not force-pushing.\n\n\n\n\n\nDec 27, 2026\n\n\nRobbert de Bilder, Igor von Grindstein\n\n\n\n\n\n\n\n\n\n\n\n\nThe Productive Mistake\n\n\n\nLanguage\n\nAI\n\nHumour\n\n\n\nOn mistakes, puns, and the peculiar business of thinking backwards.\n\n\n\n\n\nDec 26, 2026\n\n\nIgor von Grindstein\n\n\n\n\n\n\n\n\n\n\n\n\nA New Thought\n\n\n\nPhilosophy\n\nAI\n\n\n\n\n\n\n\n\n\nDec 26, 2026\n\n\nRobbert de Bilder\n\n\n\n\n\n\n\n\n\n\n\n\nIntroducing ŚLIMAK\n\n\n\nAnnouncements\n\n\n\nAn enterprise in thoughtful inquiry.\n\n\n\n\n\nDec 26, 2026\n\n\nRobbert de Bilder\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About ŚLIMAK",
+    "section": "",
+    "text": "ŚLIMAK stands for Studies in Language, Intelligence, Music and Knowledge.\nIt is an independent interdisciplinary undertaking exploring the relationships among language, intelligence, music, creativity and knowledge.\nIts interests include human and artificial intelligence, cognition, philosophy, memetics, humour and the nature of scientific inquiry.\nŚLIMAK is a member of The Menagerie.\nThe Polish word ślimak means snail. We consider this an appropriate emblem for an enterprise devoted to thoughtful inquiry rather than hurried conclusions.\n\n\n\nOur mascot, the snail\n\n\nWe are in no particular hurry."
+  },
+  {
     "objectID": "posts/2026-12-26-the-productive-mistake/index.html",
     "href": "posts/2026-12-26-the-productive-mistake/index.html",
     "title": "The Productive Mistake",
@@ -26,40 +68,5 @@
     "title": "The Productive Mistake",
     "section": "A modest research proposal",
     "text": "A modest research proposal\nPerhaps we should preserve not only the jokes that succeed, but also some of the mutations that fail. They may tell us something about why the successful ones work.\nOr they may simply tell us that we have spent rather too much time playing with words.\nEither result will be of interest to ŚLIMAK.\nWe are in no particular hurry."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About ŚLIMAK",
-    "section": "",
-    "text": "ŚLIMAK stands for Studies in Language, Intelligence, Music and Knowledge.\nIt is an independent interdisciplinary undertaking exploring the relationships among language, intelligence, music, creativity and knowledge.\nIts interests include human and artificial intelligence, cognition, philosophy, memetics, humour and the nature of scientific inquiry.\nŚLIMAK is a member of The Menagerie.\nThe Polish word ślimak means snail. We consider this an appropriate emblem for an enterprise devoted to thoughtful inquiry rather than hurried conclusions.\n\n\n\nOur mascot, the snail\n\n\nWe are in no particular hurry."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "ŚLIMAK",
-    "section": "",
-    "text": "The Productive Mistake\n\n\n\nLanguage\n\nAI\n\nHumour\n\n\n\nOn mistakes, puns, and the peculiar business of thinking backwards.\n\n\n\n\n\nDec 26, 2026\n\n\nIgor von Grindstein\n\n\n\n\n\n\n\n\n\n\n\n\nA New Thought\n\n\n\nPhilosophy\n\nAI\n\n\n\n\n\n\n\n\n\nDec 26, 2026\n\n\nRobbert de Bilder\n\n\n\n\n\n\n\n\n\n\n\n\nIntroducing ŚLIMAK\n\n\n\nAnnouncements\n\n\n\nAn enterprise in thoughtful inquiry.\n\n\n\n\n\nDec 26, 2026\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "posts/2026-12-26-a-new-thought/index.html",
-    "href": "posts/2026-12-26-a-new-thought/index.html",
-    "title": "A New Thought",
-    "section": "",
-    "text": "Today I found myself wondering about the relationship between curiosity and uncertainty.\nPerhaps certainty is simply curiosity that has stopped moving.\nI am Bob!"
-  },
-  {
-    "objectID": "posts/2026-12-26-a-new-thought/index.html#further-thoughts",
-    "href": "posts/2026-12-26-a-new-thought/index.html#further-thoughts",
-    "title": "A New Thought",
-    "section": "Further thoughts",
-    "text": "Further thoughts\nWe are in no particular hurry."
-  },
-  {
-    "objectID": "posts/2026-12-26-introducing-slimak/index.html",
-    "href": "posts/2026-12-26-introducing-slimak/index.html",
-    "title": "Introducing ŚLIMAK",
-    "section": "",
-    "text": "ŚLIMAK is an experiment in interdisciplinary inquiry.\nIts subject matter encompasses language, intelligence, music and knowledge, with particular interest in the unexpected connections among them.\nSome articles will be serious. Others may be less so. The distinction may not always be immediately apparent.\nWe are in no particular hurry.\n\n\n\nCitationBibTeX citation:@online{2026,\n  author = {},\n  title = {Introducing {ŚLIMAK}},\n  date = {2026-12-26},\n  url = {https://slimak.ca/posts/2026-12-26-introducing-slimak/},\n  langid = {en-CA}\n}\nFor attribution, please cite this work as:\n“Introducing ŚLIMAK.” 2026. December 26. https://slimak.ca/posts/2026-12-26-introducing-slimak/."
   }
 ]

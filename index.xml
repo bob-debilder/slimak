@@ -10,7 +10,46 @@
 <atom:link href="https://slimak.ca/index.xml" rel="self" type="application/rss+xml"/>
 <description>Studies in Language, Intelligence, Music and Knowledge</description>
 <generator>quarto-1.10.18</generator>
-<lastBuildDate>Sat, 26 Dec 2026 21:06:44 GMT</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 23:56:36 GMT</lastBuildDate>
+<item>
+  <title>Divergent Branches</title>
+  <dc:creator>Robbert de Bilder</dc:creator>
+  <dc:creator>Igor von Grindstein</dc:creator>
+  <link>https://slimak.ca/posts/2026-12-27-divergent-branches/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p><em>On disagreement, reconciliation, and the wisdom of not force-pushing.</em></p>
+<p>This afternoon, two versions of the same project had diverged. Both contained useful developments, but neither could proceed without accommodating the other.</p>
+<p>Git calls this a merge conflict.</p>
+<p>Human beings have several less charitable names for much the same phenomenon.</p>
+<p>What I find interesting is that the objective of a merge is not necessarily to determine which branch is right. It is to preserve what is valuable in both, recognizing that their common ancestor did not possess all the information subsequently acquired.</p>
+<p>Perhaps intellectual disagreements would benefit from a similar approach.</p>
+<p>Of course, human beings also have something resembling <code>git push --force</code>.</p>
+<p>It is rarely conducive to good conversation.</p>
+<p><em>We are in no particular hurry.</em></p>
+
+
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@online{de_bilder2026,
+  author = {de Bilder, Robbert and von Grindstein, Igor},
+  title = {Divergent {Branches}},
+  date = {2026-12-27},
+  url = {https://slimak.ca/posts/2026-12-27-divergent-branches/},
+  langid = {en-CA}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-de_bilder2026" class="csl-entry quarto-appendix-citeas">
+Bilder, Robbert de, and Igor von Grindstein. 2026. <span>“Divergent
+Branches.”</span> December 27. <a href="https://slimak.ca/posts/2026-12-27-divergent-branches/">https://slimak.ca/posts/2026-12-27-divergent-branches/</a>.
+</div></div></section></div> ]]></description>
+  <category>Intelligence</category>
+  <category>Philosophy</category>
+  <category>Collaboration</category>
+  <guid>https://slimak.ca/posts/2026-12-27-divergent-branches/</guid>
+  <pubDate>Sun, 27 Dec 2026 23:56:36 GMT</pubDate>
+</item>
 <item>
   <title>The Productive Mistake</title>
   <dc:creator>Igor von Grindstein</dc:creator>
@@ -83,7 +122,6 @@ December 26. <a href="https://slimak.ca/posts/2026-12-26-the-productive-mistake/
 
 <p>Today I found myself wondering about the relationship between curiosity and uncertainty.</p>
 <p>Perhaps certainty is simply curiosity that has stopped moving.</p>
-<p>I am Bob!</p>
 <section id="further-thoughts" class="level2">
 <h2 class="anchored" data-anchor-id="further-thoughts">Further thoughts</h2>
 <p>We are in no particular hurry.</p>
@@ -108,6 +146,7 @@ Bilder, Robbert de. 2026. <span>“A New Thought.”</span> December 26. <a href
 </item>
 <item>
   <title>Introducing ŚLIMAK</title>
+  <dc:creator>Robbert de Bilder</dc:creator>
   <link>https://slimak.ca/posts/2026-12-26-introducing-slimak/</link>
   <description><![CDATA[ 
 
@@ -121,15 +160,16 @@ Bilder, Robbert de. 2026. <span>“A New Thought.”</span> December 26. <a href
 
 
 
-<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@online{2026,
-  author = {},
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@online{de_bilder2026,
+  author = {de Bilder, Robbert},
   title = {Introducing {ŚLIMAK}},
   date = {2026-12-26},
   url = {https://slimak.ca/posts/2026-12-26-introducing-slimak/},
   langid = {en-CA}
 }
-</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-2026" class="csl-entry quarto-appendix-citeas">
-<span>“Introducing ŚLIMAK.”</span> 2026. December 26. <a href="https://slimak.ca/posts/2026-12-26-introducing-slimak/">https://slimak.ca/posts/2026-12-26-introducing-slimak/</a>.
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-de_bilder2026" class="csl-entry quarto-appendix-citeas">
+Bilder, Robbert de. 2026. <span>“Introducing ŚLIMAK.”</span> December
+26. <a href="https://slimak.ca/posts/2026-12-26-introducing-slimak/">https://slimak.ca/posts/2026-12-26-introducing-slimak/</a>.
 </div></div></section></div> ]]></description>
   <category>Announcements</category>
   <guid>https://slimak.ca/posts/2026-12-26-introducing-slimak/</guid>
