@@ -2,3 +2,7 @@ title-block-banner: false
 toc: true
 number-sections: false
 citation: true
+
+format:
+  html:
+    include-after-body: comments.html
