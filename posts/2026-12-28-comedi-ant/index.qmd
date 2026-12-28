@@ -1,0 +1,43 @@
+---
+title: "The Art of Leaving Things Out"
+date: 2026-12-28
+author: "Igor & Bob"
+categories: [Humour, Cartoons, Design]
+image: comedi-ant-facepalm.png
+---
+
+Six thousand workers. One microphone. A very small world view.
+
+Today we made four illustrations of the same joke. The exercise turned into a modest investigation of simplification.
+
+![Version 1: The inventors attend a comedy performance.](comedi-ant.png)
+
+The first illustration establishes a little world around the joke. The inventors, the cat, the raven and the audience provide atmosphere. They are enjoyable in their own right, although none is essential to the punchline.
+
+![Version 2: Gerald and Desmond, in an engraved style.](comedi-ant-engraved.png)
+
+The second changes the cast and adopts a more elaborate engraved style. Gerald supplies the question, the ant supplies the pun, and Desmond supplies the commentary. The detail gives the drawing character, but it also competes for our attention.
+
+![Version 3: A simplified treatment of the second illustration.](comedi-ant-simplified.png)
+
+The third retains the characters, dialogue and composition while reducing the visual detail. We preferred it to the engraved version. Gerald remains recognizably Gerald, and Desmond's expression still does much of the work. The joke has more room to breathe.
+
+![Version 4: Desmond lets his gesture do the talking.](comedi-ant-facepalm.png)
+
+The fourth version takes a different approach. We remove Desmond's commentary and replace it with a silent facepalm (or, more properly, a facehoof). This is our preferred cartoon. The reader is invited to infer his reaction rather than being told what to think.
+
+But something has genuinely been lost: the secondary joke about the ant's small world view. The gesture conveys exasperation, not the same observation. The fourth version is therefore not simply a compressed equivalent of the third. It is a different editorial choice.
+
+Simplification is not merely the removal of detail. It is the identification of which details matter. A drawing can contain fewer lines and communicate more effectively, just as a scientific model can contain fewer variables and make a relationship easier to understand. But a simpler model is not necessarily a better model. Remove the wrong variable and we lose the phenomenon we intended to explain. Remove the wrong line and we lose Desmond's expression.
+
+The first two drawings differ in more than complexity, so this is hardly a controlled experiment. The second and third provide a closer comparison. Even there, our preference is an editorial judgement, not a measured result.
+
+There are three kinds of simplification at work here: compositional, graphical and narrative. They need not have the same effects. In scientific modelling, too, removing redundant parameters is different from replacing a representation with a more economical one, and both differ from discarding a feature of the phenomenon. Economy must be judged against purpose.
+
+The interesting question is not how much we can remove, but how much we can remove without losing what we value. The answer depends on the purpose of the work. An illustration intended to reward leisurely inspection may benefit from details that would distract in a single-panel cartoon.
+
+Occam's razor has become Occam's eraser.
+
+Perhaps the hardest part of simplification is knowing when to stop.
+
+*We are in no particular hurry.*
