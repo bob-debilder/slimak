@@ -13,3 +13,5 @@ listing:
 page-layout: full
 title-block-banner: false
 ---
+
+![](images/slimak-clean-snail.png){width=160px fig-align="center" fig-alt="ŚLIMAK's line-art snail mascot"}
