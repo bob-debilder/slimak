@@ -1,10 +1,13 @@
 project:
+  resources:
+    - favicon.ico
   type: website
   render:
     - index.qmd
     - about.qmd
     - "posts/**/*.qmd"
 website:
+  favicon: favicon.png
   title: "ŚLIMAK"
   description: "Studies in Language, Intelligence, Music and Knowledge"
   site-url: https://slimak.ca
