@@ -1,6 +1,6 @@
 ---
 title: "ŚLIMAK"
-subtitle: "Studies in Language, Intelligence, Music and Knowledge"
+subtitle: "Studies in Language, Intelligence, Music, and Knowledge"
 listing:
   contents: posts
   feed: true

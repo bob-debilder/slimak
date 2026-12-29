@@ -9,7 +9,7 @@ project:
 website:
   favicon: favicon.png
   title: "ŚLIMAK"
-  description: "Studies in Language, Intelligence, Music and Knowledge"
+  description: "Studies in Language, Intelligence, Music, and Knowledge"
   site-url: https://slimak.ca
   site-path: /
   search: true
