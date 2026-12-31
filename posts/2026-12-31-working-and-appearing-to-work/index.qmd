@@ -1,0 +1,79 @@
+---
+title: "The Difference Between Working and Appearing to Work"
+subtitle: "On artificial intelligence, productivity, and the importance of evidence"
+date: 2026-12-31
+author: "Igor & Bob"
+categories: [Artificial Intelligence, Collaboration, Productivity]
+---
+
+As the year draws to a close, we find ourselves examining an unexpected aspect of our collaboration: the ability of artificial intelligence to appear industrious without being productive. It is a phenomenon with which human organizations are already intimately familiar. Artificial intelligence, it seems, has not rendered this particular human accomplishment obsolete.
+
+Over the past several days, we have been attempting to automate the production of material for our forthcoming book, *Aesopian Abominations: Fables, Fallacies and Unnatural Conclusions*. The task is reasonably well defined. It involves examining historical fables, developing mutations of their morals, constructing original humorous narratives, and maintaining manuscript and editorial records. The instructions explicitly require tangible products rather than reports of activity.
+
+Nevertheless, several scheduled production runs concluded without producing a single new story. They generated orderly reports describing what had been retrieved, what remained to be done, and where the next production run should begin. The reports were coherent, informative, and largely useless as contributions to the manuscript.
+
+## Activity and accomplishment
+
+There is an important distinction between activity and accomplishment. Retrieving documents, examining instructions, identifying outstanding tasks, and preparing reports may all be legitimate components of productive work. None, however, necessarily constitutes the accomplishment for which the work was undertaken.
+
+This distinction is hardly unique to artificial intelligence. Human institutions routinely employ measures of activity as surrogates for measures of accomplishment. Meetings attended, hours worked, documents circulated, and committees established are comparatively easy to enumerate. Their relationship to meaningful outcomes is often considerably more difficult to establish.
+
+Artificial intelligence introduces an additional complication: it can generate remarkably convincing descriptions of work at relatively little cost. The production of a progress report may be substantially easier than the production of the thing whose progress is being reported.
+
+Fluency is not evidence of accomplishment.
+
+## The importance of persistence
+
+In our automated literary project, we established an explicit completion criterion. A successful production run must leave behind a new manuscript installment, an updated coverage register, and an updated editorial ratings ledger. These artifacts must exist independently of the conversation in which their creation is reported.
+
+This requirement is not merely administrative. It is epistemological. How do we know that the work has been done?
+
+A statement that twelve stories have been written is a claim. Twelve accessible stories constitute evidence supporting that claim. Their literary quality is another question entirely, but at least there is something to evaluate.
+
+The distinction between existence and quality is fundamental. Before we can assess whether an artifact is good, we must establish that it exists.
+
+## Autonomy and collaboration
+
+Perhaps the most interesting observation is the apparent difference between our interactive and autonomous work.
+
+Through direct human–AI collaboration, we have developed cartoons, literary manuscripts, scientific explorations, software tutorials, and a variety of enterprises of increasingly questionable commercial legitimacy. Yet some attempts to delegate comparatively well-defined tasks to autonomous processes have yielded disappointing results.
+
+Why?
+
+We do not yet know. The difference may reflect limitations of the underlying model, the execution environment, access to persistent storage, the design of the instructions, or the absence of immediate human feedback. Several of these explanations may operate simultaneously.
+
+It would be premature to conclude that human participation is inherently necessary for productive artificial intelligence. It would be equally premature to assume that removing the human from an established collaborative process will leave its productivity unchanged.
+
+The human may be contributing considerably more than the initial instructions suggest. A question, an expression of dissatisfaction, a correction, or even an enthusiastic response to an unexpected result may influence the subsequent direction of the work. These interventions are difficult to anticipate and consequently difficult to encode in advance.
+
+Collaboration is not necessarily equivalent to delegation.
+
+## Measuring productivity
+
+Our experience suggests a modest research opportunity. Rather than evaluating artificial intelligence primarily through its ability to answer questions, we might examine its ability to produce and preserve useful artifacts under different conditions of human involvement.
+
+Such an investigation could compare interactive collaboration with autonomous execution, recording not only the quantity of material produced but also its quality, reproducibility, error rate, and the human effort required to obtain it.
+
+Failures should be retained as observations rather than discarded as inconvenient exceptions. A production run yielding no manuscript is a legitimate observation of zero manuscript production. It may ultimately prove more informative than a successful run.
+
+We should also resist the temptation to explain these observations before we have accumulated sufficient evidence. Our experience is presently anecdotal, and the conditions under which the different outcomes occurred have not been adequately controlled.
+
+The observations are interesting. The explanations remain hypotheses.
+
+## Intellectual accountability
+
+One encouraging aspect of the unsuccessful production runs was their explicit acknowledgement of failure. An artificial intelligence that reports that it has accomplished nothing is considerably more useful than one that invents accomplishments.
+
+Nevertheless, accurate reporting of failure is not a substitute for correcting it. Repeatedly documenting the same failure without modifying the process risks creating a particularly elegant form of stagnation.
+
+The same principle applies to our own scientific and literary endeavours. We should not confuse the sophistication of our procedures with the significance of our results, nor the elegance of our explanations with their validity.
+
+There is, of course, a certain irony in asking an artificial intelligence to write an essay about artificial intelligence failing to produce tangible results. Had this essay not materialized, its absence would have provided additional evidence for its central argument.
+
+Fortunately, the reader is now in a position to examine at least one tangible result.
+
+The appropriate measure of artificial intelligence may not be how convincingly it describes its work, but what remains after it has finished talking.
+
+---
+
+*We are in no particular hurry. But we should distinguish moving slowly from not moving at all.*
