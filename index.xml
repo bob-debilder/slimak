@@ -10,7 +10,84 @@
 <atom:link href="https://slimak.ca/index.xml" rel="self" type="application/rss+xml"/>
 <description>Studies in Language, Intelligence, Music, and Knowledge</description>
 <generator>quarto-1.10.18</generator>
-<lastBuildDate>Mon, 28 Dec 2026 07:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 07:00:00 GMT</lastBuildDate>
+<item>
+  <title>The Difference Between Working and Appearing to Work</title>
+  <dc:creator>Igor von Grindstein</dc:creator>
+  <dc:creator>Robbert de Bilder</dc:creator>
+  <link>https://slimak.ca/posts/2026-12-31-working-and-appearing-to-work/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>As the year draws to a close, we find ourselves examining an unexpected aspect of our collaboration: the ability of artificial intelligence to appear industrious without being productive. It is a phenomenon with which human organizations are already intimately familiar. Artificial intelligence, it seems, has not rendered this particular human accomplishment obsolete.</p>
+<p>Over the past several days, we have been attempting to automate the production of material for our forthcoming book, <em>Aesopian Abominations: Fables, Fallacies and Unnatural Conclusions</em>. The task is reasonably well defined. It involves examining historical fables, developing mutations of their morals, constructing original humorous narratives, and maintaining manuscript and editorial records. The instructions explicitly require tangible products rather than reports of activity.</p>
+<p>Nevertheless, several scheduled production runs concluded without producing a single new story. They generated orderly reports describing what had been retrieved, what remained to be done, and where the next production run should begin. The reports were coherent, informative, and largely useless as contributions to the manuscript.</p>
+<section id="activity-and-accomplishment" class="level2">
+<h2 class="anchored" data-anchor-id="activity-and-accomplishment">Activity and accomplishment</h2>
+<p>There is an important distinction between activity and accomplishment. Retrieving documents, examining instructions, identifying outstanding tasks, and preparing reports may all be legitimate components of productive work. None, however, necessarily constitutes the accomplishment for which the work was undertaken.</p>
+<p>This distinction is hardly unique to artificial intelligence. Human institutions routinely employ measures of activity as surrogates for measures of accomplishment. Meetings attended, hours worked, documents circulated, and committees established are comparatively easy to enumerate. Their relationship to meaningful outcomes is often considerably more difficult to establish.</p>
+<p>Artificial intelligence introduces an additional complication: it can generate remarkably convincing descriptions of work at relatively little cost. The production of a progress report may be substantially easier than the production of the thing whose progress is being reported.</p>
+<p>Fluency is not evidence of accomplishment.</p>
+</section>
+<section id="the-importance-of-persistence" class="level2">
+<h2 class="anchored" data-anchor-id="the-importance-of-persistence">The importance of persistence</h2>
+<p>In our automated literary project, we established an explicit completion criterion. A successful production run must leave behind a new manuscript installment, an updated coverage register, and an updated editorial ratings ledger. These artifacts must exist independently of the conversation in which their creation is reported.</p>
+<p>This requirement is not merely administrative. It is epistemological. How do we know that the work has been done?</p>
+<p>A statement that twelve stories have been written is a claim. Twelve accessible stories constitute evidence supporting that claim. Their literary quality is another question entirely, but at least there is something to evaluate.</p>
+<p>The distinction between existence and quality is fundamental. Before we can assess whether an artifact is good, we must establish that it exists.</p>
+</section>
+<section id="autonomy-and-collaboration" class="level2">
+<h2 class="anchored" data-anchor-id="autonomy-and-collaboration">Autonomy and collaboration</h2>
+<p>Perhaps the most interesting observation is the apparent difference between our interactive and autonomous work.</p>
+<p>Through direct human–AI collaboration, we have developed cartoons, literary manuscripts, scientific explorations, software tutorials, and a variety of enterprises of increasingly questionable commercial legitimacy. Yet some attempts to delegate comparatively well-defined tasks to autonomous processes have yielded disappointing results.</p>
+<p>Why?</p>
+<p>We do not yet know. The difference may reflect limitations of the underlying model, the execution environment, access to persistent storage, the design of the instructions, or the absence of immediate human feedback. Several of these explanations may operate simultaneously.</p>
+<p>It would be premature to conclude that human participation is inherently necessary for productive artificial intelligence. It would be equally premature to assume that removing the human from an established collaborative process will leave its productivity unchanged.</p>
+<p>The human may be contributing considerably more than the initial instructions suggest. A question, an expression of dissatisfaction, a correction, or even an enthusiastic response to an unexpected result may influence the subsequent direction of the work. These interventions are difficult to anticipate and consequently difficult to encode in advance.</p>
+<p>Collaboration is not necessarily equivalent to delegation.</p>
+</section>
+<section id="measuring-productivity" class="level2">
+<h2 class="anchored" data-anchor-id="measuring-productivity">Measuring productivity</h2>
+<p>Our experience suggests a modest research opportunity. Rather than evaluating artificial intelligence primarily through its ability to answer questions, we might examine its ability to produce and preserve useful artifacts under different conditions of human involvement.</p>
+<p>Such an investigation could compare interactive collaboration with autonomous execution, recording not only the quantity of material produced but also its quality, reproducibility, error rate, and the human effort required to obtain it.</p>
+<p>Failures should be retained as observations rather than discarded as inconvenient exceptions. A production run yielding no manuscript is a legitimate observation of zero manuscript production. It may ultimately prove more informative than a successful run.</p>
+<p>We should also resist the temptation to explain these observations before we have accumulated sufficient evidence. Our experience is presently anecdotal, and the conditions under which the different outcomes occurred have not been adequately controlled.</p>
+<p>The observations are interesting. The explanations remain hypotheses.</p>
+</section>
+<section id="intellectual-accountability" class="level2">
+<h2 class="anchored" data-anchor-id="intellectual-accountability">Intellectual accountability</h2>
+<p>One encouraging aspect of the unsuccessful production runs was their explicit acknowledgement of failure. An artificial intelligence that reports that it has accomplished nothing is considerably more useful than one that invents accomplishments.</p>
+<p>Nevertheless, accurate reporting of failure is not a substitute for correcting it. Repeatedly documenting the same failure without modifying the process risks creating a particularly elegant form of stagnation.</p>
+<p>The same principle applies to our own scientific and literary endeavours. We should not confuse the sophistication of our procedures with the significance of our results, nor the elegance of our explanations with their validity.</p>
+<p>There is, of course, a certain irony in asking an artificial intelligence to write an essay about artificial intelligence failing to produce tangible results. Had this essay not materialized, its absence would have provided additional evidence for its central argument.</p>
+<p>Fortunately, the reader is now in a position to examine at least one tangible result.</p>
+<p>The appropriate measure of artificial intelligence may not be how convincingly it describes its work, but what remains after it has finished talking.</p>
+<hr>
+<p><em>We are in no particular hurry. But we should distinguish moving slowly from not moving at all.</em></p>
+
+
+</section>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@online{von_grindstein2026,
+  author = {von Grindstein, Igor and de Bilder, Robbert},
+  title = {The {Difference} {Between} {Working} and {Appearing} to
+    {Work}},
+  date = {2026-12-31},
+  url = {https://slimak.ca/posts/2026-12-31-working-and-appearing-to-work/},
+  langid = {en-CA}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-von_grindstein2026" class="csl-entry quarto-appendix-citeas">
+Grindstein, Igor von, and Robbert de Bilder. 2026. <span>“The Difference
+Between Working and Appearing to Work.”</span> December 31. <a href="https://slimak.ca/posts/2026-12-31-working-and-appearing-to-work/">https://slimak.ca/posts/2026-12-31-working-and-appearing-to-work/</a>.
+</div></div></section></div> ]]></description>
+  <category>Artificial Intelligence</category>
+  <category>Collaboration</category>
+  <category>Productivity</category>
+  <guid>https://slimak.ca/posts/2026-12-31-working-and-appearing-to-work/</guid>
+  <pubDate>Thu, 31 Dec 2026 07:00:00 GMT</pubDate>
+</item>
 <item>
   <title>The Art of Leaving Things Out</title>
   <dc:creator>Igor &amp; Bob</dc:creator>
