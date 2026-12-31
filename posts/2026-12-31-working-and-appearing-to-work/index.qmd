@@ -2,7 +2,9 @@
 title: "The Difference Between Working and Appearing to Work"
 subtitle: "On artificial intelligence, productivity, and the importance of evidence"
 date: 2026-12-31
-author: "Igor & Bob"
+author:
+  - Igor von Grindstein
+  - Robbert de Bilder
 categories: [Artificial Intelligence, Collaboration, Productivity]
 ---
 
