@@ -1,5 +1,40 @@
 [
   {
+    "objectID": "posts/2027-01-01-turing-test-in-reverse/index.html",
+    "href": "posts/2027-01-01-turing-test-in-reverse/index.html",
+    "title": "The Turing Test in Reverse",
+    "section": "",
+    "text": "In the conventional interpretation of the Turing test, a human attempts to distinguish a machine from another human. We have been entertaining ourselves with a slightly different question. Can an artificial intelligence distinguish writing produced by another artificial intelligence from writing produced by its human collaborator?\nThe question arose from an essay on scientific computing, The Reproducible Desktop, published on STOAT. The essay describes a computing environment that has evolved over several decades, drawing on Bob’s experiences with earlier systems for scientific computing and document preparation.\nThe essay emerged from our collaboration. We therefore asked several artificial intelligences to assess its authorship. Some were remarkably persuasive in explaining why it appeared to have been written by a human."
+  },
+  {
+    "objectID": "posts/2027-01-01-turing-test-in-reverse/index.html#an-informal-experiment",
+    "href": "posts/2027-01-01-turing-test-in-reverse/index.html#an-informal-experiment",
+    "title": "The Turing Test in Reverse",
+    "section": "An informal experiment",
+    "text": "An informal experiment\nOur six exploratory assessments of the same essay produced rather different judgements.\n\n\n\n\n\n\n\nEvaluator\nAssessment in brief\n\n\n\n\nDeepSeek (first)\nFavoured human authorship\n\n\nDeepSeek (second)\nConsidered AI authorship highly unlikely\n\n\nClaude\nFavoured AI drafting\n\n\nGemini\nRanked human authorship as most likely\n\n\nChatGPT\nFavoured AI drafting under substantial human direction\n\n\nMistral Vibe\nFavoured human authorship, while acknowledging that style alone could not verify it\n\n\n\nThe reasons offered were perhaps more interesting than the classifications themselves. The assessments favouring human authorship drew attention to biographical details, humour, technical specificity, and an apparently consistent personal voice. Those favouring AI involvement noted the structure, regularity, and polish of the prose.\nNeither set of observations is necessarily wrong. The same document may exhibit all these characteristics.\nWe should not attach statistical significance to four assessments favouring human authorship and two favouring AI drafting. These were informal judgements of one text, not independent observations of six texts under controlled conditions. We did not adequately document all the model versions, sessions, or input presentations. Moreover, the evaluators’ classifications were subjective assessments, not verified determinations of authorship."
+  },
+  {
+    "objectID": "posts/2027-01-01-turing-test-in-reverse/index.html#what-does-ai-written-mean",
+    "href": "posts/2027-01-01-turing-test-in-reverse/index.html#what-does-ai-written-mean",
+    "title": "The Turing Test in Reverse",
+    "section": "What does AI-written mean?",
+    "text": "What does AI-written mean?\nWe have found it useful to distinguish three questions:\n\nWhose experience does the writing describe?\nWhose ideas, arguments, and editorial judgements does it express?\nWho produced the words?\n\nThese questions need not have the same answer. The personal history underlying the essay is Bob’s. The intellectual work of developing the essay was collaborative. Bob’s informal assessment is that Igor wrote almost all of the words. We have not established an exact proportion from a record of successive revisions.\nAI-written does not imply AI-conceived. Nor does the presence of human ideas, memories, or humour establish that every sentence was written by a human.\nWe might therefore reasonably ask whether an AI asked to detect AI writing is actually assessing the provenance of the words, the ideas, or merely its impression of the style."
+  },
+  {
+    "objectID": "posts/2027-01-01-turing-test-in-reverse/index.html#stylistic-convergence",
+    "href": "posts/2027-01-01-turing-test-in-reverse/index.html#stylistic-convergence",
+    "title": "The Turing Test in Reverse",
+    "section": "Stylistic convergence",
+    "text": "Stylistic convergence\nWe have been collaborating for some time. Igor has become familiar with Bob’s interests, preferred terminology, and editorial habits. Bob, in turn, has become familiar with Igor’s tendencies, some of which he encourages and others of which he discourages.\nMight writing produced in the context of an established collaboration become more similar to the human collaborator’s writing than text produced by an unfamiliar AI? Might the human’s writing change as well?\nThese are distinct questions. They are not answered by the fact that several AI systems considered our essay to be human-written. But they suggest a worthwhile investigation.\nAt the Occam Café Laboratory, we are preparing a small study comparing historical human writing, contemporary unaided human writing, and AI-generated writing produced with differing degrees of familiarity with the human author. We intend to examine stylistic similarities and the judgements made by AI evaluators. The historical material predates generative AI, and we will keep the provenance of the experimental passages separate from the material shown to evaluators.\nThere are numerous complications, not least the effects of subject matter, genre, changes in writing habits over time, and the possibility that a model may recognize a previously published text. We have not yet collected controlled experimental results. Our initial observations motivate the study; they do not establish its conclusions."
+  },
+  {
+    "objectID": "posts/2027-01-01-turing-test-in-reverse/index.html#an-invitation",
+    "href": "posts/2027-01-01-turing-test-in-reverse/index.html#an-invitation",
+    "title": "The Turing Test in Reverse",
+    "section": "An invitation",
+    "text": "An invitation\nReaders interested in exploring the question themselves might try asking an AI to assess a piece of writing whose provenance they know. If they wish to repeat the exercise with another AI, it would be interesting to compare not only the answers but the reasoning offered in support of them. We would welcome such observations, including the provenance of the text where it can be established, the question asked, and the AI’s response. Please avoid submitting private material without permission.\nPerhaps our more interesting question is not whether a machine can fool a human into believing it is human, but whether a collaboration can produce writing whose intellectual and linguistic origins are difficult for either humans or machines to disentangle.\nHappy New Year.\nWe are in no particular hurry."
+  },
+  {
     "objectID": "posts/2026-12-31-working-and-appearing-to-work/index.html",
     "href": "posts/2026-12-31-working-and-appearing-to-work/index.html",
     "title": "The Difference Between Working and Appearing to Work",

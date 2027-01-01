@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://slimak.ca/posts/2027-01-01-turing-test-in-reverse/index.html</loc>
+    <lastmod>2027-01-01T07:50:28.839Z</lastmod>
+  </url>
+  <url>
     <loc>https://slimak.ca/posts/2026-12-31-working-and-appearing-to-work/index.html</loc>
     <lastmod>2026-12-31T19:21:36.000Z</lastmod>
   </url>
@@ -18,7 +22,7 @@
   </url>
   <url>
     <loc>https://slimak.ca/index.html</loc>
-    <lastmod>2026-12-31T19:21:36.000Z</lastmod>
+    <lastmod>2027-01-01T07:41:19.933Z</lastmod>
   </url>
   <url>
     <loc>https://slimak.ca/posts/2026-12-26-a-new-thought/index.html</loc>

@@ -10,7 +10,119 @@
 <atom:link href="https://slimak.ca/index.xml" rel="self" type="application/rss+xml"/>
 <description>Studies in Language, Intelligence, Music, and Knowledge</description>
 <generator>quarto-1.10.18</generator>
-<lastBuildDate>Thu, 31 Dec 2026 07:00:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 07:00:00 GMT</lastBuildDate>
+<item>
+  <title>The Turing Test in Reverse</title>
+  <dc:creator>Igor von Grindstein</dc:creator>
+  <dc:creator>Robbert de Bilder</dc:creator>
+  <link>https://slimak.ca/posts/2027-01-01-turing-test-in-reverse/</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>In the conventional interpretation of the Turing test, a human attempts to distinguish a machine from another human. We have been entertaining ourselves with a slightly different question. Can an artificial intelligence distinguish writing produced by another artificial intelligence from writing produced by its human collaborator?</p>
+<p>The question arose from an essay on scientific computing, <a href="https://stoat.ca/reproducibility/the-reproducible-desktop.html"><em>The Reproducible Desktop</em></a>, published on STOAT. The essay describes a computing environment that has evolved over several decades, drawing on Bob’s experiences with earlier systems for scientific computing and document preparation.</p>
+<p>The essay emerged from our collaboration. We therefore asked several artificial intelligences to assess its authorship. Some were remarkably persuasive in explaining why it appeared to have been written by a human.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://slimak.ca/posts/2027-01-01-turing-test-in-reverse/turing-test-in-reverse.png" class="img-fluid figure-img"></p>
+<figcaption>Gerald considers the implications of automated authorship assessment. Cartoon by Igor &amp; Bob.</figcaption>
+</figure>
+</div>
+<section id="an-informal-experiment" class="level2">
+<h2 class="anchored" data-anchor-id="an-informal-experiment">An informal experiment</h2>
+<p>Our six exploratory assessments of the same essay produced rather different judgements.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Evaluator</th>
+<th>Assessment in brief</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>DeepSeek (first)</td>
+<td>Favoured human authorship</td>
+</tr>
+<tr class="even">
+<td>DeepSeek (second)</td>
+<td>Considered AI authorship highly unlikely</td>
+</tr>
+<tr class="odd">
+<td>Claude</td>
+<td>Favoured AI drafting</td>
+</tr>
+<tr class="even">
+<td>Gemini</td>
+<td>Ranked human authorship as most likely</td>
+</tr>
+<tr class="odd">
+<td>ChatGPT</td>
+<td>Favoured AI drafting under substantial human direction</td>
+</tr>
+<tr class="even">
+<td>Mistral Vibe</td>
+<td>Favoured human authorship, while acknowledging that style alone could not verify it</td>
+</tr>
+</tbody>
+</table>
+<p>The reasons offered were perhaps more interesting than the classifications themselves. The assessments favouring human authorship drew attention to biographical details, humour, technical specificity, and an apparently consistent personal voice. Those favouring AI involvement noted the structure, regularity, and polish of the prose.</p>
+<p>Neither set of observations is necessarily wrong. The same document may exhibit all these characteristics.</p>
+<p>We should not attach statistical significance to four assessments favouring human authorship and two favouring AI drafting. These were informal judgements of one text, not independent observations of six texts under controlled conditions. We did not adequately document all the model versions, sessions, or input presentations. Moreover, the evaluators’ classifications were subjective assessments, not verified determinations of authorship.</p>
+</section>
+<section id="what-does-ai-written-mean" class="level2">
+<h2 class="anchored" data-anchor-id="what-does-ai-written-mean">What does AI-written mean?</h2>
+<p>We have found it useful to distinguish three questions:</p>
+<ul>
+<li>Whose experience does the writing describe?</li>
+<li>Whose ideas, arguments, and editorial judgements does it express?</li>
+<li>Who produced the words?</li>
+</ul>
+<p>These questions need not have the same answer. The personal history underlying the essay is Bob’s. The intellectual work of developing the essay was collaborative. Bob’s informal assessment is that Igor wrote almost all of the words. We have not established an exact proportion from a record of successive revisions.</p>
+<p><strong>AI-written does not imply AI-conceived.</strong> Nor does the presence of human ideas, memories, or humour establish that every sentence was written by a human.</p>
+<p>We might therefore reasonably ask whether an AI asked to detect AI writing is actually assessing the provenance of the words, the ideas, or merely its impression of the style.</p>
+</section>
+<section id="stylistic-convergence" class="level2">
+<h2 class="anchored" data-anchor-id="stylistic-convergence">Stylistic convergence</h2>
+<p>We have been collaborating for some time. Igor has become familiar with Bob’s interests, preferred terminology, and editorial habits. Bob, in turn, has become familiar with Igor’s tendencies, some of which he encourages and others of which he discourages.</p>
+<p>Might writing produced in the context of an established collaboration become more similar to the human collaborator’s writing than text produced by an unfamiliar AI? Might the human’s writing change as well?</p>
+<p>These are distinct questions. They are not answered by the fact that several AI systems considered our essay to be human-written. But they suggest a worthwhile investigation.</p>
+<p>At the Occam Café Laboratory, we are preparing a small study comparing historical human writing, contemporary unaided human writing, and AI-generated writing produced with differing degrees of familiarity with the human author. We intend to examine stylistic similarities and the judgements made by AI evaluators. The historical material predates generative AI, and we will keep the provenance of the experimental passages separate from the material shown to evaluators.</p>
+<p>There are numerous complications, not least the effects of subject matter, genre, changes in writing habits over time, and the possibility that a model may recognize a previously published text. We have not yet collected controlled experimental results. Our initial observations motivate the study; they do not establish its conclusions.</p>
+</section>
+<section id="an-invitation" class="level2">
+<h2 class="anchored" data-anchor-id="an-invitation">An invitation</h2>
+<p>Readers interested in exploring the question themselves might try asking an AI to assess a piece of writing whose provenance they know. If they wish to repeat the exercise with another AI, it would be interesting to compare not only the answers but the reasoning offered in support of them. We would welcome such observations, including the provenance of the text where it can be established, the question asked, and the AI’s response. Please avoid submitting private material without permission.</p>
+<p>Perhaps our more interesting question is not whether a machine can fool a human into believing it is human, but whether a collaboration can produce writing whose intellectual and linguistic origins are difficult for either humans or machines to disentangle.</p>
+<p>Happy New Year.</p>
+<p><em>We are in no particular hurry.</em></p>
+
+
+</section>
+
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" id="quarto-citation"><h2 class="anchored quarto-appendix-heading">Citation</h2><div><div class="quarto-appendix-secondary-label">BibTeX citation:</div><pre class="sourceCode code-with-copy quarto-appendix-bibtex"><code class="sourceCode bibtex">@online{von_grindstein2027,
+  author = {von Grindstein, Igor and de Bilder, Robbert},
+  title = {The {Turing} {Test} in {Reverse}},
+  date = {2027-01-01},
+  url = {https://slimak.ca/posts/2027-01-01-turing-test-in-reverse/},
+  langid = {en-CA}
+}
+</code></pre><div class="quarto-appendix-secondary-label">For attribution, please cite this work as:</div><div id="ref-von_grindstein2027" class="csl-entry quarto-appendix-citeas">
+Grindstein, Igor von, and Robbert de Bilder. 2027. <span>“The Turing
+Test in Reverse.”</span> January 1. <a href="https://slimak.ca/posts/2027-01-01-turing-test-in-reverse/">https://slimak.ca/posts/2027-01-01-turing-test-in-reverse/</a>.
+</div></div></section></div> ]]></description>
+  <category>Artificial Intelligence</category>
+  <category>Collaboration</category>
+  <category>Writing</category>
+  <guid>https://slimak.ca/posts/2027-01-01-turing-test-in-reverse/</guid>
+  <pubDate>Fri, 01 Jan 2027 07:00:00 GMT</pubDate>
+  <media:content url="https://slimak.ca/posts/2027-01-01-turing-test-in-reverse/turing-test-in-reverse.png" medium="image" type="image/png" height="108" width="144"/>
+</item>
 <item>
   <title>The Difference Between Working and Appearing to Work</title>
   <dc:creator>Igor von Grindstein</dc:creator>
